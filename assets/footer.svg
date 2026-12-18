@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="decorative footer wave">
   <defs>
     <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8957e5" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8957e5" stop-opacity="0.05"/>
+      <stop offset="0" stop-color="#ffb347" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0.05"/>
     </linearGradient>
     <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.6"/>
-      <stop offset="1" stop-color="#1f6feb" stop-opacity="0.05"/>
+      <stop offset="0" stop-color="#ff6b4a" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ff6b4a" stop-opacity="0.05"/>
     </linearGradient>
   </defs>
   <style>
