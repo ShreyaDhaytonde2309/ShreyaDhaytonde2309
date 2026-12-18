@@ -1,9 +1,23 @@
 <h1 align="center">Hi 👋, I'm Shreya Dhaytonde</h1>
-<h3 align="center">Full-stack developer working on AI agents and RAG</h3>
+
+<p align="center"><b>Full-stack developer</b> &nbsp;·&nbsp; AI agents &amp; RAG &nbsp;·&nbsp; TypeScript &amp; Python</p>
+
+<p align="center">Full Stack Intern at <b>Calfus</b> &nbsp;·&nbsp; Final-year IT student at <b>VIT Pune</b> &nbsp;·&nbsp; Pune, India</p>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=ShreyaDhaytonde2309&label=Profile%20views&color=555555&style=flat" alt="Profile views" />
 <a href="https://github.com/ShreyaDhaytonde2309?tab=followers"><img src="https://img.shields.io/github/followers/ShreyaDhaytonde2309?label=Followers&style=flat&logo=github&color=555555" alt="Followers" /></a>
+<a href="https://www.linkedin.com/in/shreya-dhaytonde-a2aaa2287/"><img src="https://img.shields.io/badge/LinkedIn-connect-555555?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shreyadhaytonde23@gmail.com"><img src="https://img.shields.io/badge/Email-reach%20out-555555?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+<a href="#about">About</a> &nbsp;·&nbsp;
+<a href="#achievements">Achievements</a> &nbsp;·&nbsp;
+<a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
+<a href="#education--certifications">Education</a> &nbsp;·&nbsp;
+<a href="#github-stats">Stats</a> &nbsp;·&nbsp;
+<a href="#connect-with-me">Connect</a>
 </p>
 
 ## About
@@ -80,12 +94,12 @@
 ## GitHub stats
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShreyaDhaytonde2309&show_icons=true&count_private=true&title_color=c9d1d9&icon_color=8b949e&text_color=8b949e&bg_color=0d1117&border_color=30363d" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ShreyaDhaytonde2309&layout=compact&langs_count=8&title_color=c9d1d9&text_color=8b949e&bg_color=0d1117&border_color=30363d" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShreyaDhaytonde2309&show_icons=true&count_private=true&title_color=d8a657&icon_color=e78a4e&text_color=a9b665&ring_color=e78a4e&bg_color=0d1117&border_color=30363d" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=ShreyaDhaytonde2309&layout=compact&langs_count=8&title_color=d8a657&text_color=a9b665&bg_color=0d1117&border_color=30363d" alt="Top languages" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=ShreyaDhaytonde2309&background=0d1117&border=30363d&stroke=30363d&ring=8b949e&fire=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=c9d1d9&sideLabels=8b949e&dates=8b949e" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=ShreyaDhaytonde2309&background=0d1117&border=30363d&stroke=30363d&ring=e78a4e&fire=d8a657&currStreakNum=d4be98&sideNums=a9b665&currStreakLabel=d8a657&sideLabels=a9b665&dates=928374" alt="GitHub streak" />
 </p>
 
 ## Connect with me
