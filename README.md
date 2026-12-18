@@ -25,7 +25,7 @@
 
 ### Tech stack
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | <img height="34" src="https://skillicons.dev/icons?i=py,c,java,js,ts&theme=dark" alt="Languages" /> <br/> Python · C · Java (basic) · JavaScript · TypeScript · SQL |
 | **Frontend** | <img height="34" src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" alt="Frontend" /> <br/> HTML · CSS · Tailwind CSS · React · Next.js · TanStack Query |
