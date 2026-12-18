@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/banner.svg" alt="Shreya Dhaytonde - Full-Stack Developer, AI Agents and RAG" width="100%" />
+<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/banner.svg?v=3" alt="Shreya Dhaytonde - Full-Stack Developer, AI Agents and RAG" width="100%" />
 
 <a href="https://github.com/ShreyaDhaytonde2309"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C9B98F&center=true&vCenter=true&width=700&height=45&lines=Hi+%F0%9F%91%8B%2C+I'm+Shreya+Dhaytonde;I+build+AI+agents%2C+RAG+apps+%26+web+products;TypeScript+%C2%B7+Python+%C2%B7+React+%C2%B7+Node.js;Agentic+AI+%C2%B7+RAG+%C2%B7+DevOps" alt="Typing SVG" /></a>
 
@@ -9,7 +9,7 @@
 <img src="https://komarev.com/ghpvc/?username=ShreyaDhaytonde2309&label=Profile%20views&color=4f8f86&style=flat" alt="Profile views" />
 <a href="https://github.com/ShreyaDhaytonde2309?tab=followers"><img src="https://img.shields.io/github/followers/ShreyaDhaytonde2309?label=Followers&style=flat&logo=github&color=4f8f86" alt="Followers" /></a>
 
-<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg?v=3" width="100%" alt="" />
 
 </div>
 
@@ -21,7 +21,7 @@
 - 🏆 **Winner**, Calfus Inc. Hackathon Ep-H1 26 · **Top 15**, Adobe Hackathon 2025 · **2nd runner-up**, Calfus internal Shark Tank
 - 💬 Ask me about **TypeScript, React, Node.js, RAG and CI/CD**
 
-<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## 🧩 Tech Stack
 
@@ -48,7 +48,7 @@
 
 **Core concepts:** DSA · OOPs · DBMS · OS · Computer Networks · System Design
 
-<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## 🎓 Education & Certifications
 
@@ -57,7 +57,7 @@
 - **Database Management System**, NPTEL, IIT Kharagpur · Jan to Mar 2025
 - **SQL (Advanced)**, HackerRank · Dec 2024
 
-<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## 📊 GitHub Stats
 
@@ -70,7 +70,7 @@
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## 🤝 Connect With Me
 
@@ -80,6 +80,6 @@
 <a href="mailto:shreyadhaytonde23@gmail.com"><img src="https://img.shields.io/badge/Email-9a5a4e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/ShreyaDhaytonde2309"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/footer.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/footer.svg?v=3" width="100%" alt="" />
 
 </div>
