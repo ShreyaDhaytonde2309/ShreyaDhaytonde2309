@@ -1,8 +1,12 @@
+<p align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/banner.png" alt="Shreya Dhaytonde, shreyadhaytonde23@gmail.com, ShreyaDhaytonde2309" width="100%" /></p>
+
 <h1 align="center">Hi 👋, I'm Shreya Dhaytonde</h1>
 
 <p align="center"><b>Full-stack developer</b> &nbsp;·&nbsp; AI agents &amp; RAG &nbsp;·&nbsp; TypeScript &amp; Python</p>
 
-<p align="center">Full Stack Intern at <b>Calfus</b> &nbsp;·&nbsp; Final-year IT student at <b>VIT Pune</b> &nbsp;·&nbsp; Pune, India</p>
+<p align="center">Full Stack Intern at <b>Calfus</b> &nbsp;·&nbsp; Technical Lead @<b>ITSA</b></p>
+
+<p align="center">Final-year IT student at <b>VIT Pune</b> &nbsp;·&nbsp; Pune, India</p>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=ShreyaDhaytonde2309&label=Profile%20views&color=555555&style=flat" alt="Profile views" />
@@ -23,6 +27,7 @@
 ## About
 
 - 🔭 Working on **AI agents and RAG applications** as a Full Stack Intern at **Calfus**
+- 🛠 **Technical Lead @ITSA**
 - 🌱 Learning **Agentic AI, system design and production CI/CD pipelines**
 - 🎓 Final-year **B.Tech in Information Technology** at **Vishwakarma Institute of Technology, Pune**
 - 💬 Ask me about **TypeScript, React, Node.js, RAG and CI/CD**
