@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/header-2.png" alt="Shreya Dhaytonde, shreyadhaytonde23@gmail.com, ShreyaDhaytonde2309" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ShreyaDhaytonde2309/ShreyaDhaytonde2309/main/assets/header-3.png" alt="Shreya Dhaytonde, shreyadhaytonde23@gmail.com, ShreyaDhaytonde2309" width="100%" /></p>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=ShreyaDhaytonde2309&label=Profile%20views&color=555555&style=flat" alt="Profile views" />
