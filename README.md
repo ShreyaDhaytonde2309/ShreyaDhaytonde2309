@@ -20,10 +20,10 @@
 
 ```ts
 const shreya = {
-  role:       "Full Stack Intern @ Calfus",
-  lead:       "Technical Lead @ ITSA",
+  role:       "Full Stack Intern @Calfus",
+  lead:       "Technical Lead @ITSA",
   studying:   "B.Tech IT, VIT Pune (2027)",
-  building:   ["AI agents", "RAG applications"],
+  building:   ["AI agents", "RAG applications", "Web applications"],
   learning:   ["Agentic AI", "system design", "production CI/CD"],
   askMeAbout: ["TypeScript", "React", "Node.js", "RAG", "CI/CD"],
 };
